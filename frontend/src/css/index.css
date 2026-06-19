@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* Fonts */
+  --font-display: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Colors - Light Mode (Default) */
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #FAFAF9;
+  --bg-tertiary: #F1EFEA;
+  --bg-accent-soft: #FFF2EB; /* Soft orange backdrop */
+  
+  --text-primary: #1C1917;
+  --text-secondary: #6B6661;
+  --text-muted: #A8A29E;
+  
+  --orange-primary: #FF6B35;
+  --orange-hover: #E85D2A;
+  --orange-border: #FFD4C2;
+  --orange-glow: rgba(255, 107, 53, 0.2);
+
+  --border-color: #E7E5E4;
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 4px 20px -2px rgba(255, 107, 53, 0.06), 0 2px 10px -1px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 10px 30px -5px rgba(255, 107, 53, 0.08), 0 8px 24px -6px rgba(0, 0, 0, 0.06);
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.6);
+  --glass-blur: blur(12px);
+
+  --success: #10B981;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+}
+
+[data-theme="dark"] {
+  /* Colors - Dark Mode */
+  --bg-primary: #121214;
+  --bg-secondary: #1A1A1E;
+  --bg-tertiary: #27272A;
+  --bg-accent-soft: #2D1D16;
+  
+  --text-primary: #FAFAF9;
+  --text-secondary: #A8A29E;
+  --text-muted: #78716C;
+  
+  --orange-primary: #FF7F50;
+  --orange-hover: #FFA07A;
+  --orange-border: #4D2D20;
+  --orange-glow: rgba(255, 127, 80, 0.3);
+
+  --border-color: #27272A;
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 20px -2px rgba(0, 0, 0, 0.4), 0 2px 10px -1px rgba(255, 127, 80, 0.03);
+  --shadow-lg: 0 10px 30px -5px rgba(0, 0, 0, 0.5), 0 8px 24px -6px rgba(255, 127, 80, 0.05);
+  --glass-bg: rgba(26, 26, 30, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.05);
+  --glass-blur: blur(12px);
+}
+
+/* Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+}
+
+/* App Layout Grid */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--text-muted);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--orange-primary);
+}
